@@ -150,7 +150,7 @@ port without a restart.
   "mcpServers": {
     "bk880": {
       "command": "/opt/homebrew/bin/uv",
-      "args": ["run", "--directory", "/path/to/bk880", "bk880-mcp"],
+      "args": ["run", "--extra", "mcp", "--directory", "/path/to/bk880", "bk880-mcp"],
       "env": { "BK880_SERIAL": "123A45678" }
     }
   }
